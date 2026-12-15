@@ -9,6 +9,21 @@
   "pub_date": "2026-11-15T09:00:00-05:00",
   "title": "첫 방송 (파일럿)"
  },
+ "_pending_episode_ep001_full_not_published": {
+  "_pub_date_note": "공개 날짜는 선생님 판정·방송 편성 뒤에 정한다. 지금은 지어내지 않고 비워 둔다.",
+  "description": "지아 · 미나 · 소라 · 린, 네 사람의 본편 1회. 종소리가 또 닭이 된 밤부터 이름 없는 편지까지, 첫 정기방송 전날 밤의 점검 이야기.",
+  "duration_precise_seconds": 661.62,
+  "duration_seconds": 662,
+  "episode_number": 1,
+  "explicit": "no",
+  "file": "episodes/ep001-full-v1.mp3",
+  "file_size_bytes": 3970160,
+  "id": "ep001-full",
+  "pub_date": null,
+  "status": "pending_final_review",
+  "status_note": "본편 1회는 2026-11-23 합성 82블록 완료·조립·기술 검수(길이 661.62초, 피크 -1.01dB, 풀스케일 샘플 0)까지 끝났다. 선생님 청취 판정과 방송 편성이 끝나기 전까지 episodes 배열과 feed.xml에 넣지 않는다. 공개가 결정되면 이 항목을 episodes 배열로 옮기고 pub_date를 그때 확정해 채운다.",
+  "title": "첫 정기방송 전날 밤 (본편 1회)"
+ },
  "_pending_episode_ep001_not_published": {
   "_pub_date_note": "공개 날짜는 판정 뒤에 정한다. 지금은 지어내지 않고 비워 둔다.",
   "description": "지아 · 미나 · 소라 · 린, 네 사람의 첫 방송. 배경음악과 효과음을 얹은 v2 판입니다.",
@@ -41,6 +56,34 @@
  },
  "episodes": [
   {
+   "description": "12월 15일 아침 방송. 오늘의 뉴스 세 가지, 연말 통계 읽는 법, 연말 공연·전시 고르는 법.",
+   "duration_precise_seconds": 802.95,
+   "duration_seconds": 803,
+   "episode_number": 4,
+   "explicit": "no",
+   "file": "episodes/ep004-morning-v1.mp3",
+   "file_size_bytes": 4818095,
+   "id": "ep004-morning",
+   "pub_date": "2026-12-15T07:00:00-05:00",
+   "status": "pending_push",
+   "status_note": "제작·검수 완료. GitHub 인증 부재로 push 대기 중이며, 3회 인트로판과 같은 push로 함께 게시된다(게시 순서 유지).",
+   "title": "오늘의 첫 줄, 그리고 연말의 숫자 (본편 4회 · 아침)"
+  },
+  {
+   "description": "물가 숫자는 내렸다는데 왜 내 장바구니만 무거운지, 골목 끝 분식집 사장님과 함께 풀어보는 생활 물가 이야기. 한결과 네 사람의 자기소개가 담긴 인트로가 붙은 인트로판.",
+   "duration_precise_seconds": 767.4,
+   "duration_seconds": 767,
+   "episode_number": 3,
+   "explicit": "no",
+   "file": "episodes/ep003-intro-v1.mp3",
+   "file_size_bytes": 4604935,
+   "id": "ep003-intro",
+   "pub_date": "2026-12-14T21:03:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-14 선생님 승인(21:02)으로 인트로판 게시. 무인트로판(ep3-final.mp3)은 게시하지 않고 인트로판으로 대체. 팟캐스트 피드는 공개 이메일이 정해지기 전까지 생성하지 않는다.",
+   "title": "장바구니의 무게 (본편 3회 · 인트로판)"
+  },
+  {
    "description": "정기방송 전날 밤 우편함에서 발견된, 보낸 사람 없는 편지 한 통을 네 사람이 함께 여는 이야기.",
    "duration_precise_seconds": 668.314762,
    "duration_seconds": 668,
@@ -54,20 +97,5 @@
    "status_note": "2026-12-13 선생님 지시로 청취용 게시. 팟캐스트 피드는 공개 이메일이 정해지기 전까지 생성하지 않는다.",
    "title": "이름 없는 편지 (본편 2회)"
   }
- ],
- "_pending_episode_ep001_full_not_published": {
-  "_pub_date_note": "공개 날짜는 선생님 판정·방송 편성 뒤에 정한다. 지금은 지어내지 않고 비워 둔다.",
-  "description": "지아 · 미나 · 소라 · 린, 네 사람의 본편 1회. 종소리가 또 닭이 된 밤부터 이름 없는 편지까지, 첫 정기방송 전날 밤의 점검 이야기.",
-  "duration_precise_seconds": 661.62,
-  "duration_seconds": 662,
-  "episode_number": 1,
-  "explicit": "no",
-  "file": "episodes/ep001-full-v1.mp3",
-  "file_size_bytes": 3970160,
-  "id": "ep001-full",
-  "pub_date": null,
-  "status": "pending_final_review",
-  "status_note": "본편 1회는 2026-11-23 합성 82블록 완료·조립·기술 검수(길이 661.62초, 피크 -1.01dB, 풀스케일 샘플 0)까지 끝났다. 선생님 청취 판정과 방송 편성이 끝나기 전까지 episodes 배열과 feed.xml에 넣지 않는다. 공개가 결정되면 이 항목을 episodes 배열로 옮기고 pub_date를 그때 확정해 채운다.",
-  "title": "첫 정기방송 전날 밤 (본편 1회)"
- }
+ ]
 }
