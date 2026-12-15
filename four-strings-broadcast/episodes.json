@@ -56,6 +56,20 @@
  },
  "episodes": [
   {
+   "description": "독감 숫자의 다음 페이지를 펼치고, 이번 주 생일을 맞는 『호두까기 인형』과 『크리스마스 캐럴』을 만나는 저녁 방송. 심은 질문 Q1을 남긴다.",
+   "duration_precise_seconds": 938.89,
+   "duration_seconds": 939,
+   "episode_number": 5,
+   "explicit": "no",
+   "file": "episodes/ep005-evening-v1.mp3",
+   "file_size_bytes": 5633742,
+   "id": "ep005-evening",
+   "pub_date": "2026-12-15T19:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-15 저녁 회차. ep4-script(92블록)를 15분 안팎 결정에 맞춰 55블록으로 압축 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "숫자의 다음 페이지, 그리고 생일 맞은 두 작품 (본편 5회 · 저녁)"
+  },
+  {
    "description": "12월 15일 아침 방송. 오늘의 뉴스 세 가지, 연말 통계 읽는 법, 연말 공연·전시 고르는 법.",
    "duration_precise_seconds": 802.95,
    "duration_seconds": 803,
@@ -65,8 +79,8 @@
    "file_size_bytes": 4818095,
    "id": "ep004-morning",
    "pub_date": "2026-12-15T07:00:00-05:00",
-   "status": "pending_push",
-   "status_note": "제작·검수 완료. GitHub 인증 부재로 push 대기 중이며, 3회 인트로판과 같은 push로 함께 게시된다(게시 순서 유지).",
+   "status": "published_for_listening",
+   "status_note": "2026-12-15 아침 게시 완료 (라이브 확인).",
    "title": "오늘의 첫 줄, 그리고 연말의 숫자 (본편 4회 · 아침)"
   },
   {
