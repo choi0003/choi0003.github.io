@@ -56,6 +56,20 @@
  },
  "episodes": [
   {
+   "description": "내린 숫자와 오른 숫자가 한 장바구니에 같이 있는 이유를 풀고, 겨울밤에 읽는 『설국』과 『모모』를 만나는 아침 방송. 심은 질문 Q1의 조각으로 『모모』의 회색 신사들을 놓는다.",
+   "duration_precise_seconds": 813.47,
+   "duration_seconds": 813,
+   "episode_number": 6,
+   "explicit": "no",
+   "file": "episodes/ep006-morning-v1.mp3",
+   "file_size_bytes": 4881259,
+   "id": "ep006-morning",
+   "pub_date": "2026-12-16T07:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-16 아침 회차. 기획안 수요일 편성(오늘의 첫 줄·장바구니의 무게·책과 음악 사이)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "내린 숫자와 오른 숫자, 그리고 겨울밤의 책 (본편 6회 · 아침)"
+  },
+  {
    "description": "독감 숫자의 다음 페이지를 펼치고, 이번 주 생일을 맞는 『호두까기 인형』과 『크리스마스 캐럴』을 만나는 저녁 방송. 심은 질문 Q1을 남긴다.",
    "duration_precise_seconds": 938.89,
    "duration_seconds": 939,
