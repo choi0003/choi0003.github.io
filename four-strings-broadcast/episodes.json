@@ -56,6 +56,20 @@
  },
  "episodes": [
   {
+   "description": "연말에 몰리는 일정과 피로를 조사 숫자로 보고, 유네스코에 오른 한지로 연말 소품을 만드는 과정을 따라가는 저녁 방송. 심은 질문 Q1의 조각으로 '서두른 날은 장면이 적다'를 놓는다.",
+   "duration_precise_seconds": 829.09,
+   "duration_seconds": 829,
+   "episode_number": 7,
+   "explicit": "no",
+   "file": "episodes/ep007-evening-v1.mp3",
+   "file_size_bytes": 4974986,
+   "id": "ep007-evening",
+   "pub_date": "2026-12-16T19:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-16 저녁 회차. 기획안 수요일 저녁 편성(세상을 읽는 법·손끝의 예술)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "몰려드는 연말, 그리고 천 년 가는 종이 (본편 7회 · 저녁)"
+  },
+  {
    "description": "내린 숫자와 오른 숫자가 한 장바구니에 같이 있는 이유를 풀고, 겨울밤에 읽는 『설국』과 『모모』를 만나는 아침 방송. 심은 질문 Q1의 조각으로 『모모』의 회색 신사들을 놓는다.",
    "duration_precise_seconds": 813.47,
    "duration_seconds": 813,
