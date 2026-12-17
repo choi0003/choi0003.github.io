@@ -56,6 +56,20 @@
  },
  "episodes": [
   {
+   "description": "오늘의 첫 줄로 G20 폐막과 아시아나의 마지막 비행을 전하고, 독감 유행기의 숫자와 생활 수칙, 동네의 겨울 준비 점검을 따라가는 아침 방송. 심은 질문 Q1의 조각으로 '몸의 신호를 놓친 날은 기억에도 흐릿하다'를 놓는다.",
+   "duration_precise_seconds": 955.9,
+   "duration_seconds": 956,
+   "episode_number": 8,
+   "explicit": "no",
+   "file": "episodes/ep008-morning-v1.mp3",
+   "file_size_bytes": 5735933,
+   "id": "ep008-morning",
+   "pub_date": "2026-12-17T07:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-17 아침 회차. 기획안 목요일 아침 편성(오늘의 첫 줄·몸과 계절·우리 동네 이야기)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "칼칼한 목과 훈훈한 방, 그리고 동네의 겨울 준비 (본편 8회 · 아침)"
+  },
+  {
    "description": "연말에 몰리는 일정과 피로를 조사 숫자로 보고, 유네스코에 오른 한지로 연말 소품을 만드는 과정을 따라가는 저녁 방송. 심은 질문 Q1의 조각으로 '서두른 날은 장면이 적다'를 놓는다.",
    "duration_precise_seconds": 829.09,
    "duration_seconds": 829,
