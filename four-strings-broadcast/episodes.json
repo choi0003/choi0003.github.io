@@ -166,6 +166,20 @@
    "status": "published_for_listening",
    "status_note": "2026-12-17 저녁 회차. 기획안 목요일 저녁 편성(문화 한 입 확장판·이름 없는 편지)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
    "title": "올해의 문화 한 장면, 그리고 이름 없는 편지 (본편 9회 · 저녁)"
+  },
+  {
+   "description": "오늘의 첫 줄로 코스피 5,100선 회복과 국립중앙박물관 관람객 700만 돌파, 주말 추위를 전하고, 한 해를 숫자로 정리할 때의 함정과 연말 소비 점검을 따라가는 아침 방송. 심은 질문 Q1의 조각으로 '숫자로만 정리한 한 해는 내 한 해가 아니다'를 놓는다.",
+   "duration_precise_seconds": 801.57,
+   "duration_seconds": 802,
+   "episode_number": 10,
+   "explicit": "no",
+   "file": "episodes/ep010-morning-v1.mp3",
+   "file_size_bytes": 4809944,
+   "id": "ep010-morning",
+   "pub_date": "2026-12-18T07:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-18 아침 회차. 기획안 금요일 아침 편성(오늘의 첫 줄·숫자로 보는 세상·장바구니의 무게)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "평균에 없는 내 한 해, 그리고 연말 장바구니 점검 (본편 10회 · 아침)"
   }
  ]
 }
