@@ -194,6 +194,20 @@
    "status": "published_for_listening",
    "status_note": "2026-12-18 저녁 회차. 기획안 금요일 저녁 편성(한 주 정리: 세상을 읽는 법·책과 음악 사이)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
    "title": "하나로 합쳐진 하늘길, 그리고 올해 남은 음악 (본편 11회 · 저녁)"
+  },
+  {
+   "description": "오늘의 첫 줄 주말판으로 주말 한파와 내일 스타십 Flight 16 발사를 전하고, 호두까기인형이 열리는 주말 문화와 한파·독감 속 몸 챙기기를 따라가는 아침 방송. 심은 질문 Q1의 조각으로 '몸으로 계절을 챙긴 날은 장면으로 남는다'를 놓는다.",
+   "duration_precise_seconds": 820.79,
+   "duration_seconds": 821,
+   "episode_number": 12,
+   "explicit": "no",
+   "file": "episodes/ep012-morning-v1.mp3",
+   "file_size_bytes": 4925144,
+   "id": "ep012-morning",
+   "pub_date": "2026-12-19T07:00:00-05:00",
+   "status": "published_for_listening",
+   "status_note": "2026-12-19 아침 회차. 기획안 토요일 아침 편성(오늘의 첫 줄 주말판·문화 한 입·몸과 계절)으로 제작, 로컬 음성 합성·조립·검수 완료 후 게시.",
+   "title": "체감 영하 10도의 아침, 그리고 호두까기인형이 열리는 주말 (본편 12회 · 아침)"
   }
  ]
 }
